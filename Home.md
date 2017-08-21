@@ -10,7 +10,7 @@ The Python Client is compatible with _WSO2 Data Analytics Server_ version _4.0.0
 * Introduction (this page)
 * [Installation Guide](Installation-Guide)
 * [Siddhi App Management using Python Client](Siddhi-App-Management)
-* [Using Event Simulator]()
+* [Using Event Simulator](Event-Simulator)
 
 # Quick Demo
 The following is a demo code on Siddhi App Management. This code retrieves the list of Siddhi Apps published in WSO2 DAS 4.0.
