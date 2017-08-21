@@ -16,10 +16,9 @@ The Python Client is compatible with _WSO2 Data Analytics Server_ version _4.0.0
 The following is a demo code on Siddhi App Management. This code retrieves the list of Siddhi Apps published in WSO2 DAS 4.0.
 
 **Step 1** - Download, Compile and Run WSO2 DAS 4.0.
- - Clone WSO2 DAS 4.0 from [Github Repository](https://github.com/wso2/product-das).
- - Compile the code via Maven (`mvn install` from source root).
- - Extract `product-das/modules/distribution/target/wso2das-4.0.0-SNAPSHOT.zip` to a suitable location (say `DAS_HOME`).
- - Navigate to `DAS_Home/bin/` and run `sh worker.sh`.
+  - Obtain WSO2 DAS 4.0-M6 binary distribution from https://github.com/wso2/product-das/releases/tag/v4.0.0-M6.
+  - Extract `wso2das-4.0.0-SNAPSHOT.zip` to a suitable location (say `DAS_HOME`).
+  - Navigate to `DAS_Home/bin/` and run `sh worker.sh`.
 
 **Step 2** - Load Python Imports.
 ```python
