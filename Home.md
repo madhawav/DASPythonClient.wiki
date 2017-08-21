@@ -9,7 +9,6 @@ The Python Client is compatible with _WSO2 Data Analytics Server_ version _4.0.0
 # Content
 * Introduction (this page)
 * [Installation Guide](Installation-Guide)
-* Full Quick Demo
 * [Siddhi App Management using Python Client]()
 * [Using Event Simulator]()
 
