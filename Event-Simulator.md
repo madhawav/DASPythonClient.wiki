@@ -62,4 +62,4 @@ if eventSimulatorClient.saveSimulationFeedConfiguration(svr):
     print("Successfully Saved Simulation Feed Configuration")
 ```
 
-For more examples on Event Simulator, refer [EventSimulatorTests](../Tests/EventSimulatorTests.py).
+For more examples on Event Simulator, refer [EventSimulatorTests](..tree/master/Tests/EventSimulatorTests.py).
