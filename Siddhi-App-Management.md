@@ -41,3 +41,17 @@ siddhiAppManagementClient = dasPythonClient.getSiddhiAppManagementClient()
 status = siddhiAppManagementClient.retrieveStatusSiddhiApp("TestSiddhiApp")
 print (status) # prints status of siddhi app (active)
 ```
+
+# Save new Siddhi App
+```python
+from DAS4PythonAPI.DAS4PythonClient import DAS4PythonClient
+
+dasPythonClient = DAS4PythonClient(self.hostUrl)
+siddhiAppManagerClient = dasPythonClient.getSiddhiAppManagementClient()
+
+siddhiApp = "[SAMPLE_SIDDHI_APP_CODE]"
+
+if siddhiAppManagerClient.saveSiddhiApp(siddhiApp):
+    print("Successfully saved!")
+
+```
